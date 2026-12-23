@@ -20,11 +20,15 @@ Average of **20 warm runs** on `src/main.mr` (pattern: `"walk_dir"` / hex: `7761
 | Rank | Tool | Avg / run | Mode |
 | :---: | :--- | :---: | :--- |
 | 1 | **`mrgrep -x` (`mg -x`)** | **2.50 ms** | Binary / hex |
-| 2 | **`mrgrep` (`mg`)** | **2.56 ms** | Text |
-| 3 | **`mora-grep`** | **2.78 ms** | Text (pure Mora) |
-| 4 | **`grep`** | **3.08 ms** | Text |
-| 5 | **`bgrep`** | **3.25 ms** | Binary / hex |
-| 6 | **`ripgrep` (`rg`)** | **4.73 ms** | Text |
+| 2 | **`mrgrep` (`mg`)** | **2.53 ms** | Text |
+| 3 | **`bgrep`** | **3.14 ms** | Binary / hex |
+| 4 | **`egrep`** | **3.14 ms** | Text |
+| 5 | **`grep`** | **3.28 ms** | Text |
+| 6 | **`fgrep`** | **3.99 ms** | Text |
+| 7 | **`ripgrep` (`rg`)** | **5.86 ms** | Text |
+| 8 | **`ugrep`** | **7.57 ms** | Text |
+| 9 | **`git grep`** | **13.46 ms** | Text (Git) |
+| 10 | **`ag` (The Silver Searcher)** | **20.26 ms** | Text |
 
 Re-run the benchmark anytime:
 

@@ -1,52 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-  <rect width="760" height="360" rx="14" fill="#0f172a"/>
-  <text x="32" y="42" fill="#f8fafc" font-size="20" font-weight="700">mrgrep (mg) Benchmark Comparison</text>
-  <text x="32" y="64" fill="#94a3b8" font-size="12">Average of 20 warm runs on src/main.mr (pattern: "walk_dir" / hex: 77616c6b5f646972) — lower is faster</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" rx="14" fill="#0f172a"/>
+  <text x="32" y="40" fill="#f8fafc" font-size="20" font-weight="700">mrgrep (mg) vs 9 Search Tools</text>
+  <text x="32" y="62" fill="#94a3b8" font-size="12">Average of 20 warm runs on src/main.mr (pattern: "walk_dir" / hex: 77616c6b5f646972) — lower is faster</text>
 
-  <!-- Grid lines (max = 5.0 ms -> width = 460 px, x0 = 180) -->
-  <line x1="180" y1="90" x2="180" y2="305" stroke="#334155" stroke-width="1"/>
-  <line x1="272" y1="90" x2="272" y2="305" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="364" y1="90" x2="364" y2="305" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="456" y1="90" x2="456" y2="305" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="548" y1="90" x2="548" y2="305" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="640" y1="90" x2="640" y2="305" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Grid lines (max = 22 ms -> width = 528 px, x0 = 180, scale = 24 px/ms) -->
+  <line x1="180" y1="86" x2="180" y2="448" stroke="#334155" stroke-width="1"/>
+  <line x1="300" y1="86" x2="300" y2="448" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="420" y1="86" x2="420" y2="448" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="540" y1="86" x2="540" y2="448" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="660" y1="86" x2="660" y2="448" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
 
-  <text x="180" y="324" fill="#64748b" font-size="11" text-anchor="middle">0 ms</text>
-  <text x="272" y="324" fill="#64748b" font-size="11" text-anchor="middle">1 ms</text>
-  <text x="364" y="324" fill="#64748b" font-size="11" text-anchor="middle">2 ms</text>
-  <text x="456" y="324" fill="#64748b" font-size="11" text-anchor="middle">3 ms</text>
-  <text x="548" y="324" fill="#64748b" font-size="11" text-anchor="middle">4 ms</text>
-  <text x="640" y="324" fill="#64748b" font-size="11" text-anchor="middle">5 ms</text>
+  <text x="180" y="466" fill="#64748b" font-size="11" text-anchor="middle">0 ms</text>
+  <text x="300" y="466" fill="#64748b" font-size="11" text-anchor="middle">5 ms</text>
+  <text x="420" y="466" fill="#64748b" font-size="11" text-anchor="middle">10 ms</text>
+  <text x="540" y="466" fill="#64748b" font-size="11" text-anchor="middle">15 ms</text>
+  <text x="660" y="466" fill="#64748b" font-size="11" text-anchor="middle">20 ms</text>
 
-  <!-- mrgrep -x : 2.50 ms -> 230 px -->
-  <text x="168" y="114" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">mrgrep -x (hex)</text>
-  <rect x="180" y="96" width="230" height="26" rx="6" fill="#22c55e"/>
-  <text x="420" y="114" fill="#4ade80" font-size="12" font-weight="700">2.50 ms</text>
+  <!-- 1. mrgrep -x : 2.50 ms -> 60 px -->
+  <text x="168" y="109" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">mrgrep -x (hex)</text>
+  <rect x="180" y="92" width="60" height="24" rx="5" fill="#22c55e"/>
+  <text x="250" y="109" fill="#4ade80" font-size="12" font-weight="700">2.50 ms</text>
 
-  <!-- mrgrep : 2.56 ms -> 235.5 px -->
-  <text x="168" y="150" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">mrgrep (text)</text>
-  <rect x="180" y="132" width="236" height="26" rx="6" fill="#10b981"/>
-  <text x="426" y="150" fill="#34d399" font-size="12" font-weight="700">2.56 ms</text>
+  <!-- 2. mrgrep : 2.53 ms -> 60.7 px -->
+  <text x="168" y="145" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">mrgrep (text)</text>
+  <rect x="180" y="128" width="61" height="24" rx="5" fill="#10b981"/>
+  <text x="251" y="145" fill="#34d399" font-size="12" font-weight="700">2.53 ms</text>
 
-  <!-- mora-grep : 2.78 ms -> 255.8 px -->
-  <text x="168" y="186" fill="#cbd5e1" font-size="13" text-anchor="end">mora-grep (.mr)</text>
-  <rect x="180" y="168" width="256" height="26" rx="6" fill="#38bdf8"/>
-  <text x="446" y="186" fill="#7dd3fc" font-size="12" font-weight="600">2.78 ms</text>
+  <!-- 3. bgrep : 3.14 ms -> 75.4 px -->
+  <text x="168" y="181" fill="#cbd5e1" font-size="13" text-anchor="end">bgrep (hex)</text>
+  <rect x="180" y="164" width="75" height="24" rx="5" fill="#f59e0b"/>
+  <text x="265" y="181" fill="#fcd34d" font-size="12" font-weight="600">3.14 ms</text>
 
-  <!-- grep : 3.08 ms -> 283.4 px -->
-  <text x="168" y="222" fill="#cbd5e1" font-size="13" text-anchor="end">grep</text>
-  <rect x="180" y="204" width="283" height="26" rx="6" fill="#64748b"/>
-  <text x="473" y="222" fill="#cbd5e1" font-size="12" font-weight="600">3.08 ms</text>
+  <!-- 4. egrep : 3.14 ms -> 75.4 px -->
+  <text x="168" y="217" fill="#cbd5e1" font-size="13" text-anchor="end">egrep</text>
+  <rect x="180" y="200" width="75" height="24" rx="5" fill="#64748b"/>
+  <text x="265" y="217" fill="#cbd5e1" font-size="12" font-weight="600">3.14 ms</text>
 
-  <!-- bgrep : 3.25 ms -> 299 px -->
-  <text x="168" y="258" fill="#cbd5e1" font-size="13" text-anchor="end">bgrep (hex)</text>
-  <rect x="180" y="240" width="299" height="26" rx="6" fill="#f59e0b"/>
-  <text x="489" y="258" fill="#fcd34d" font-size="12" font-weight="600">3.25 ms</text>
+  <!-- 5. grep : 3.28 ms -> 78.7 px -->
+  <text x="168" y="253" fill="#cbd5e1" font-size="13" text-anchor="end">grep</text>
+  <rect x="180" y="236" width="79" height="24" rx="5" fill="#64748b"/>
+  <text x="269" y="253" fill="#cbd5e1" font-size="12" font-weight="600">3.28 ms</text>
 
-  <!-- ripgrep : 4.73 ms -> 435.2 px -->
-  <text x="168" y="294" fill="#cbd5e1" font-size="13" text-anchor="end">ripgrep (rg)</text>
-  <rect x="180" y="276" width="435" height="26" rx="6" fill="#ef4444"/>
-  <text x="625" y="294" fill="#fca5a5" font-size="12" font-weight="600">4.73 ms</text>
+  <!-- 6. fgrep : 3.99 ms -> 95.8 px -->
+  <text x="168" y="289" fill="#cbd5e1" font-size="13" text-anchor="end">fgrep</text>
+  <rect x="180" y="272" width="96" height="24" rx="5" fill="#64748b"/>
+  <text x="286" y="289" fill="#cbd5e1" font-size="12" font-weight="600">3.99 ms</text>
 
-  <text x="32" y="346" fill="#64748b" font-size="11">Measured on macOS (Apple Silicon) · Native binary size: 51 KB (mrgrep)</text>
+  <!-- 7. ripgrep : 5.86 ms -> 140.6 px -->
+  <text x="168" y="325" fill="#cbd5e1" font-size="13" text-anchor="end">ripgrep (rg)</text>
+  <rect x="180" y="308" width="141" height="24" rx="5" fill="#38bdf8"/>
+  <text x="331" y="325" fill="#7dd3fc" font-size="12" font-weight="600">5.86 ms</text>
+
+  <!-- 8. ugrep : 7.57 ms -> 181.7 px -->
+  <text x="168" y="361" fill="#cbd5e1" font-size="13" text-anchor="end">ugrep</text>
+  <rect x="180" y="344" width="182" height="24" rx="5" fill="#818cf8"/>
+  <text x="372" y="361" fill="#a5b4fc" font-size="12" font-weight="600">7.57 ms</text>
+
+  <!-- 9. git grep : 13.46 ms -> 323 px -->
+  <text x="168" y="397" fill="#cbd5e1" font-size="13" text-anchor="end">git grep</text>
+  <rect x="180" y="380" width="323" height="24" rx="5" fill="#fb923c"/>
+  <text x="513" y="397" fill="#fdba74" font-size="12" font-weight="600">13.46 ms</text>
+
+  <!-- 10. ag : 20.26 ms -> 486.2 px -->
+  <text x="168" y="433" fill="#cbd5e1" font-size="13" text-anchor="end">ag (Silver Searcher)</text>
+  <rect x="180" y="416" width="486" height="24" rx="5" fill="#ef4444"/>
+  <text x="676" y="433" fill="#fca5a5" font-size="12" font-weight="600">20.26 ms</text>
+
+  <text x="32" y="488" fill="#64748b" font-size="11">Measured on macOS (Apple Silicon) · Native binary size: 51 KB (mrgrep)</text>
 </svg>
