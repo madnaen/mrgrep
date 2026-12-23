@@ -1,0 +1,9 @@
+# Binaries
+/mrgrep
+/mg
+/mora-grep
+*.o
+*.dSYM/
+
+# OS
+.DS_Store

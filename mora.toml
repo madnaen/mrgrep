@@ -1,0 +1,6 @@
+[package]
+name = "mora-grep"
+version = "0.1.0"
+entry = "src/main.mr"
+
+[dependencies]
